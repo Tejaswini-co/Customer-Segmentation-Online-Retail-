@@ -133,13 +133,26 @@ python src/segmentation.py
 
 The project includes comprehensive visualizations saved in `visuals/charts/`:
 
-- **RFM Distributions**: Histograms showing the distribution of Recency, Frequency, and Monetary values
-- **Elbow Method Plot**: Determination of optimal cluster number
-- **Cluster Scatter Plot**: 2D visualization of customer segments
-- **Box Plots**: Statistical comparison of RFM metrics across clusters
-- **Pie Chart**: Customer distribution by segment
-- **Top Countries**: Revenue contribution by country
-- **Monthly Revenue Trends**: Time-series analysis of sales
+### RFM Distributions
+![RFM Distributions](visuals/charts/rfm_distributions.png)
+
+### Elbow Method for Optimal Clusters
+![Elbow Method](visuals/charts/elbow_method.png)
+
+### Customer Segments Scatter Plot
+![Cluster Scatter](visuals/charts/scatter_recency_monetary.png)
+
+### Cluster Analysis Box Plots
+![Cluster Analysis](visuals/charts/cluster_analysis.png)
+
+### Customer Distribution by Segment
+![Cluster Distribution](visuals/charts/cluster_distribution.png)
+
+### Top Countries by Revenue
+![Top Countries](visuals/charts/top_countries.png)
+
+### Monthly Revenue Trends
+![Monthly Revenue](visuals/charts/monthly_revenue.png)
 
 ## 💡 Business Insights & Recommendations
 
