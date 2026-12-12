@@ -1,7 +1,7 @@
 # Customer Segmentation using RFM Analysis and K-Means Clustering
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Dataset](https://img.shields.io/badge/Dataset-UCI%20Online%20Retail-blue.svg)](https://archive.ics.uci.edu/ml/datasets/Online+Retail)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org/)
 
 ## 📊 Project Overview
